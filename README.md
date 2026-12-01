@@ -324,10 +324,6 @@ flowchart LR
   </picture>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarang999&bg_color=0B0D12&color=F2F0EA&line=FF6B35&point=5CE1E6&area=true&area_color=FF6B35&hide_border=true&radius=8&custom_title=Contributions%20in%20the%20last%2031%20days" alt="Contribution activity over the last 31 days" width="100%" />
-</p>
-
 <p align="center"><sub>GitHub only. Most of my day-to-day work ships through private GitLab repos (86 merge requests at Konnect in the last two weeks), so the real cadence is higher than this graph shows.</sub></p>
 
 ## What people I shipped with say
