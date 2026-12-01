@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=5CE1E6&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Available+15%E2%80%9320+h+%2F+week+for+US%2C+UK%2C+EU+and+APAC+teams" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=C2410C&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Available+15%E2%80%9320+h+%2F+week+for+US%2C+UK%2C+EU+and+APAC+teams" alt="I design your product in Figma, then ship it on web and mobile. Konnect: 2 codebases to 1, Android app 128 to 36 MB. Chili's: 1.29M+ users, $16M in the first month. Available 15–20 hours a week for US, UK, EU and APAC teams." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=5CE1E6&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Konnect%3A+86+merge+requests+and+5+releases+in+two+weeks;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Available+15%E2%80%9320+h+%2F+week+for+US%2C+UK%2C+EU+and+APAC+teams" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=C2410C&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Konnect%3A+86+merge+requests+and+5+releases+in+two+weeks;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Available+15%E2%80%9320+h+%2F+week+for+US%2C+UK%2C+EU+and+APAC+teams" alt="I design your product in Figma, then ship it on web and mobile. Konnect: 86 merge requests and 5 releases in two weeks. App Store and Google Play launches, handled end to end. Konnect: 2 codebases to 1, Android app 128 to 36 MB. Chili's: 1.29M+ users, $16M in the first month. Available 15–20 hours a week for US, UK, EU and APAC teams." />
   </picture>
 </p>
 
@@ -21,6 +21,7 @@
   <img src="https://img.shields.io/badge/Lead_Software_Engineer-Konnect_·_Seoul-FF6B35?style=flat-square" alt="Lead Software Engineer at Konnect, Seoul" />
   <img src="https://img.shields.io/badge/Open_to-contract_work_·_15–20_h%2Fweek-5CE1E6?style=flat-square" alt="Open to contract work, 15–20 hours a week" />
   <img src="https://img.shields.io/badge/Experience-5%2B_years-F2F0EA?style=flat-square" alt="5+ years of experience" />
+  <img src="https://img.shields.io/badge/Ships_to-App_Store_·_Google_Play_·_Web-FF6B35?style=flat-square" alt="Ships to the App Store, Google Play and the web" />
   <img src="https://komarev.com/ghpvc/?username=sarang999&label=Profile%20views&color=5CE1E6&style=flat-square" alt="Profile views" />
 </p>
 
@@ -49,6 +50,14 @@
     <td align="center"><h2>$16M</h2>first-month revenue<br/><sub>after the migration</sub></td>
     <td align="center"><h2>−94%</h2>API latency<br/><sub>800 → 50 ms · 3-layer cache</sub></td>
   </tr>
+  <tr>
+    <td align="center"><h2>86</h2>merge requests<br/><sub>13 working days · Konnect</sub></td>
+    <td align="center"><h2>5</h2>production releases<br/><sub>Android 1.0.14 → 1.0.16</sub></td>
+    <td align="center"><h2>1,025</h2>files redesigned<br/><sub>web + Android + iOS, one change</sub></td>
+    <td align="center"><h2>−82–90%</h2>image weight<br/><sub>hero 396 → 71 KB</sub></td>
+    <td align="center"><h2>−1.7 s</h2>desktop paint<br/><sub>3.96 → 2.26 s · median of 5</sub></td>
+    <td align="center"><h2>26</h2>languages of push<br/><sub>iOS FCM/APNs + 4 Android channels</sub></td>
+  </tr>
 </table>
 
 ## From design to ship, one owner
@@ -66,6 +75,49 @@ flowchart LR
   class D,G warm
   class B,S,W cool
 ```
+
+## Store launch, handled · engineering you can audit
+
+Every line below is something I did at Konnect in the last two weeks, not a promise.
+
+<table>
+  <tr>
+    <th width="34%">🚀 App Store + Google Play, end to end</th>
+    <th width="33%">🧪 Engineering standards</th>
+    <th width="33%">🤝 Working with me</th>
+  </tr>
+  <tr valign="top">
+    <td>
+
+- Apple Developer, App Store Connect, bundle IDs, signing and provisioning, **in your accounts**
+- TestFlight, and Play internal and closed testing (including the **12-tester, 14-day** test new Play accounts need)
+- Store listing, privacy labels, **Data safety** form, privacy manifest, age rating
+- **Push** (APNs + FCM), deep links, analytics, crash reporting
+- Android **16 KB page-size** compliant, upload-key signing, no personal data in logs
+- Review rejections handled: demo login, in-app account deletion, privacy policy
+
+</td>
+    <td>
+
+- Typecheck, lint and tests on **every merge request**
+- An **ADR with revert steps** for every decision that matters
+- Every release checked at **9 widths (320–1920 px)** for identical text, API calls and pixels
+- Performance budgets: Core Web Vitals in the green; app size and start-up on **real devices**
+- Separate **dev and prod** apps, analytics and keys
+- Accessibility (WCAG 2.2 AA) and right-to-left layouts from the first screen
+
+</td>
+    <td>
+
+- A reply within **one working day**; a written update and demo **every week**
+- **3–4 hours** of daily overlap with your time zone
+- **Least-privilege access**: your Apple, Google and cloud accounts; no secrets in the repo; NDA on request
+- **Handover pack**: README, runbook, release guide, ADRs, recorded walkthrough
+- No lock-in: your IP, your repos, your accounts
+
+</td>
+  </tr>
+</table>
 
 ## Work with me
 
@@ -101,7 +153,13 @@ AI search with streamed answers, events, taxi cashback, onboarding and profiles,
 - Moved the web app from CRA to **Next.js 16.4** on React 19 and converted **192 / 192 files** to strict TypeScript with zero `any`, compiling every file both ways to prove runtime behaviour unchanged.
 - Fixed 10+ live production bugs, added native Sign in with Apple, and documented every decision in **11 ADRs** with revert steps.
 
-<sub>Next.js 16.4 · React 19 · React Native 0.81 · Expo SDK 54 · TypeScript · Redux Toolkit · Reanimated 4 · Firebase Auth · pnpm · Turborepo · GitLab CI · AWS · Playwright · Figma</sub>
+**The last two weeks (16 Nov – 1 Dec 2026): 86 merge requests, 5 production releases**
+- Rolled out the **new Konnect UI** on web (mobile, tablet, desktop), Android and iOS in one **1,025-file** change on the live API, then a **redesigned AI search** (419 files) with streamed answers, step-by-step progress, translation, text selection and inline source chips.
+- Built **push notifications end to end**: inbox with an unseen badge, in-app banner, 4 Android channels, iOS push via **FCM/APNs** with a Swift **Notification Service Extension** for image pushes, deep links and events in 26 languages, with a safe fallback while the backend rolled out.
+- Took iOS from **no Apple setup to TestFlight**: App IDs, App Store Connect, distribution signing, a separate dev app on its own Firebase project, APNs keys per environment, and **Google Analytics 4** with dev and prod kept apart.
+- Cut image weight **82–90%**; route data arrives **650 ms** sooner and About on desktop paints **1.7 s** sooner. Made location, weather and directions work for visitors **outside Korea**. Readied Android for Google Play: upload-key signing, **16 KB pages**, no personal data in release logs.
+
+<sub>Next.js 16.4 · React 19 · React Native 0.81 · Expo SDK 54 · TypeScript · Redux Toolkit · Reanimated 4 · Firebase Auth · pnpm · Turborepo · GitLab CI · AWS · Playwright · Figma · FCM · APNs · App Store Connect · Google Play Console · GA4</sub>
 </details>
 
 <details>
@@ -192,6 +250,26 @@ flowchart LR
     </td>
   </tr>
   <tr>
+    <td><b>Release &amp; stores</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/App_Store_Connect-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store Connect" />
+      <img src="https://img.shields.io/badge/TestFlight-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="TestFlight" />
+      <img src="https://img.shields.io/badge/Google_Play_Console-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play Console" />
+      <img src="https://img.shields.io/badge/FCM_%2B_APNs-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="FCM and APNs push" />
+      <img src="https://img.shields.io/badge/Google_Analytics_4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics 4" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Git, GitLab &amp; CI/CD</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+      <img src="https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI/CD" />
+      <img src="https://img.shields.io/badge/Merge_requests_%26_review-12151D?style=for-the-badge&logo=gitlab&logoColor=FC6D26" alt="Merge requests and code review" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+    </td>
+  </tr>
+  <tr>
     <td><b>Motion &amp; 3D</b></td>
     <td>
       <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
@@ -206,8 +284,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white" alt="Turborepo" />
       <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
       <img src="https://img.shields.io/badge/Redis_%2F_Valkey-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis / Valkey" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-      <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
     </td>
   </tr>
@@ -230,6 +307,28 @@ flowchart LR
     </td>
   </tr>
 </table>
+
+## Shipping streak
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sarang999&theme=dark&hide_border=true&background=0B0D12&ring=FF6B35&fire=FF6B35&currStreakNum=F2F0EA&currStreakLabel=5CE1E6&sideNums=F2F0EA&sideLabels=5CE1E6&dates=8A8F9C&stroke=232838" />
+    <img src="https://streak-stats.demolab.com?user=sarang999&hide_border=true&background=FFFFFF&ring=FF6B35&fire=FF6B35&currStreakNum=0B0D12&currStreakLabel=C2410C&sideNums=0B0D12&sideLabels=0E7490&dates=57606F&stroke=E5E7EB" alt="GitHub streak: total contributions, current streak and longest streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarang999/sarang999/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/sarang999/sarang999/output/github-contribution-grid-snake.svg" alt="Animated snake eating the GitHub contribution grid" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sarang999&bg_color=0B0D12&color=F2F0EA&line=FF6B35&point=5CE1E6&area=true&area_color=FF6B35&hide_border=true&radius=8&custom_title=Contributions%20in%20the%20last%2031%20days" alt="Contribution activity over the last 31 days" width="100%" />
+</p>
+
+<p align="center"><sub>GitHub only. Most of my day-to-day work ships through private GitLab repos (86 merge requests at Konnect in the last two weeks), so the real cadence is higher than this graph shows.</sub></p>
 
 ## What people I shipped with say
 
@@ -276,7 +375,7 @@ flowchart LR
 
 <!--
 Keywords: Lead Software Engineer, Design Engineer, Freelance React Native Developer, Contract Next.js Developer,
-Figma UI/UX Designer who codes, Product Designer and Engineer, MVP development, App Store and Google Play launch,
+Figma UI/UX Designer who codes, Product Designer and Engineer, MVP development, App Store and Google Play launch, TestFlight, push notifications, FCM, APNs, GitLab CI/CD,
 React, Next.js 16, React Native, Expo, TypeScript, Monorepo, Turborepo, App size optimisation, Web performance,
 Design systems, Konnect, Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chao, Pella, MilkPEP, Seoul, remote contract, US, UK, Europe, Germany, Netherlands, Switzerland, UAE, Korea, Japan
 -->
