@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=5CE1E6&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Atelier+Sarang%3A+Figma+%E2%86%92+web%2C+iOS+and+Android+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Priced+per+project%3A+scope%2C+timeline%2C+urgency" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=C2410C&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Atelier+Sarang%3A+Figma+%E2%86%92+web%2C+iOS+and+Android+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Priced+per+project%3A+scope%2C+timeline%2C+urgency" alt="I design your product in Figma, then ship it on web and mobile. Atelier Sarang: Figma to web, iOS and Android, live. App Store and Google Play launches, handled end to end. Konnect: 2 codebases to 1, Android app 128 to 36 MB. Chili's: 1.29M+ users, $16M in the first month. Priced per project by scope, timeline and urgency." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=5CE1E6&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Shipframe%3A+architecture%2C+design%2C+web+%2B+apps+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Priced+per+project%3A+scope%2C+timeline%2C+urgency" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=C2410C&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Shipframe%3A+architecture%2C+design%2C+web+%2B+apps+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Priced+per+project%3A+scope%2C+timeline%2C+urgency" alt="I design your product in Figma, then ship it on web and mobile. Shipframe: architecture, design, web and apps, live. App Store and Google Play launches, handled end to end. Konnect: 2 codebases to 1, Android app 128 to 36 MB. Chili's: 1.29M+ users, $16M in the first month. Priced per project by scope, timeline and urgency." />
   </picture>
 </p>
 
@@ -19,14 +19,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Lead_Software_Engineer-Konnect_·_Seoul-FF6B35?style=flat-square" alt="Lead Software Engineer at Konnect, Seoul" />
-  <a href="https://sarangchaudhary.vercel.app/hire/"><img src="https://img.shields.io/badge/Atelier_Sarang-product_design_%26_app_launch_studio-5CE1E6?style=flat-square" alt="Atelier Sarang, product design and app launch studio" /></a>
+  <a href="https://sarangchaudhary.vercel.app/hire/"><img src="https://img.shields.io/badge/Shipframe-web_%26_mobile_architecture%2C_design_%26_app_launch-5CE1E6?style=flat-square" alt="Shipframe, web and mobile architecture, design and app launch studio" /></a>
   <img src="https://img.shields.io/badge/Experience-5%2B_years-F2F0EA?style=flat-square" alt="5+ years of experience" />
   <img src="https://img.shields.io/badge/Ships_to-App_Store_·_Google_Play_·_Web-FF6B35?style=flat-square" alt="Ships to the App Store, Google Play and the web" />
   <img src="https://komarev.com/ghpvc/?username=sarang999&label=Profile%20views&color=5CE1E6&style=flat-square" alt="Profile views" />
 </p>
 
 > [!TIP]
-> **The thirty-second version.** I take a product from a blank Figma file to the App Store, Google Play and the web, as one person: UX research, flows, a theme that is yours alone, the Next.js and React Native build, and the store release. Today I lead web and mobile at **Konnect**, an AI travel super-app in Seoul, where I design the product with the CEO and then ship it. Before that, at Gale Partners, I built web and mobile products for **Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chão, Pella and MilkPEP**. Client projects run through **Atelier Sarang**, my product design and app launch studio, priced per project. Every result below is measured before and after.
+> **The thirty-second version.** I take a product from a blank Figma file to the App Store, Google Play and the web, as one person: UX research, flows, a theme that is yours alone, the Next.js and React Native build, and the store release. Today I lead web and mobile at **Konnect**, an AI travel super-app in Seoul, where I design the product with the CEO and then ship it. Before that, at Gale Partners, I built web and mobile products for **Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chão, Pella and MilkPEP**. Client projects run through **Shipframe**, my architecture, design and engineering studio for web and mobile, priced per project. That includes contract architecture and AI search and chat front ends. Every result below is measured before and after.
 
 <p align="center">
   <b>This pitch in your language:</b>
@@ -119,9 +119,9 @@ Every line below comes from a product that is live today, not a promise.
   </tr>
 </table>
 
-## Atelier Sarang · work with me
+## Shipframe · work with me
 
-**Atelier Sarang** is my product design and app launch studio: one accountable owner from the first Figma screen to the store listing.
+**Shipframe** is my architecture, design and engineering studio for web and mobile: one accountable owner from the project structure and the first Figma screen to the store listing.
 
 | | What you get | Time |
 |---|---|---|
@@ -134,6 +134,19 @@ Every line below comes from a product that is live today, not a promise.
 **Pricing is per project.** Scope, timeline and urgency set the quote, and it's open to discussion. Tell me your budget and I'll shape the scope or a phased plan to fit it. After a 30-minute call you get a fixed, itemised quote within two working days, paid in milestones.
 
 <sub>Your IP, your repos, your accounts; store developer accounts are opened in your name. NDA on request.</sub>
+
+### Contract & advisory
+
+For teams that already have a product and want senior help on how it is built. Quoted per engagement (fixed scope, a set number of days, or monthly advisory), always negotiable.
+
+| | What you receive |
+|---|---|
+| 🏛️ **Web & mobile architecture** | Architecture diagram and target state, monorepo or multi-repo plan with package boundaries, shared theme / i18n / analytics / data layers |
+| 🗂️ **Project structure & codebase setup** | Folder and module structure, strict TypeScript, lint, tests, CI/CD, environments, release flow and onboarding docs |
+| ⚖️ **Design decisions & technical reviews** | ADRs with options, measurements and revert steps; codebase and performance review with a ranked fix list |
+| 💬 **AI search & chat front end** | Answers streamed live with markdown, citations and source chips, progress, stop and retry, fast on low-end phones, same UI on web and app |
+| 🧑‍💻 **Fractional frontend lead** | Code review, standards, roadmap and estimates, mentoring on an agreed schedule |
+| 🤖 **AI-assisted engineering setup** | Agent configuration, review gates, secrets hygiene and a written workflow your team keeps |
 
 <p align="center">
   <a href="https://sarangchaudhary.vercel.app/hire/"><b>Book a 30-minute call →</b></a>
@@ -345,7 +358,7 @@ flowchart LR
 
 ## How I work with clients
 
-- **Through Atelier Sarang**, a small independent studio. A limited number of projects at a time, so each gets a senior owner and an agreed schedule.
+- **Through Shipframe**, a small independent studio. A limited number of projects at a time, so each gets a senior owner and an agreed schedule.
 - **A demo and a written update every week.** Every decision gets an ADR with revert steps.
 - **Measured before and after**, on real devices. If a number doesn't move, you hear it from me first.
 - **Your IP, your repos, your accounts.** Handover docs, so your team keeps the result.
@@ -374,7 +387,7 @@ flowchart LR
 </div>
 
 <!--
-Keywords: Atelier Sarang, product design and app launch studio, Lead Software Engineer, Design Engineer, Freelance React Native Developer, Contract Next.js Developer,
+Keywords: Shipframe, web and mobile architecture, project structure, design decisions, AI search and chat UI, streaming AI answers, product design and app launch studio, Lead Software Engineer, Design Engineer, Freelance React Native Developer, Contract Next.js Developer,
 Figma UI/UX Designer who codes, Product Designer and Engineer, MVP development, App Store and Google Play launch, TestFlight, push notifications, FCM, APNs, GitLab CI/CD,
 React, Next.js 16, React Native, Expo, TypeScript, Monorepo, Turborepo, App size optimisation, Web performance,
 Design systems, Konnect, Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chao, Pella, MilkPEP, Seoul, remote contract, US, UK, Europe, Germany, Netherlands, Switzerland, UAE, Korea, Japan
