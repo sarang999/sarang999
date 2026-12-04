@@ -26,7 +26,7 @@
 </p>
 
 > [!TIP]
-> **The thirty-second version.** I take a product from a blank Figma file to the App Store, Google Play and the web, as one person: UX research, flows, a theme that is yours alone, the Next.js and React Native build, and the store release. Today I lead web and mobile at **Konnect**, an AI travel super-app in Seoul, where I design the product with the CEO and then ship it. Before that, at Gale Partners, I built web and mobile products for **Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chão, Pella and MilkPEP**. Client projects run through **Shipframe**, my architecture, design and engineering studio for web and mobile, priced per project. That includes contract architecture and AI search and chat front ends. Every result below is measured before and after.
+> **The thirty-second version.** I take a product from a blank Figma file to the App Store, Google Play and the web, as one person: UX research, flows, a theme that is yours alone, the Next.js and React Native build, and the store release. Today I lead web and mobile at **Konnect**, an AI travel super-app in Seoul, where I design the product with the CEO and then ship it. Before that, at Gale Partners, I built web and mobile products for **Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chão, Pella and MilkPEP**. Every result below is measured before and after.
 
 <p align="center">
   <b>This pitch in your language:</b>
