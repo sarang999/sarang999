@@ -4,14 +4,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=5CE1E6&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Konnect%3A+86+merge+requests+and+5+releases+in+two+weeks;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Available+15%E2%80%9320+h+%2F+week+for+US%2C+UK%2C+EU+and+APAC+teams" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=C2410C&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Konnect%3A+86+merge+requests+and+5+releases+in+two+weeks;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Available+15%E2%80%9320+h+%2F+week+for+US%2C+UK%2C+EU+and+APAC+teams" alt="I design your product in Figma, then ship it on web and mobile. Konnect: 86 merge requests and 5 releases in two weeks. App Store and Google Play launches, handled end to end. Konnect: 2 codebases to 1, Android app 128 to 36 MB. Chili's: 1.29M+ users, $16M in the first month. Available 15–20 hours a week for US, UK, EU and APAC teams." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=5CE1E6&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Atelier+Sarang%3A+Figma+%E2%86%92+web%2C+iOS+and+Android+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Priced+per+project%3A+scope%2C+timeline%2C+urgency" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=C2410C&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Atelier+Sarang%3A+Figma+%E2%86%92+web%2C+iOS+and+Android+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Priced+per+project%3A+scope%2C+timeline%2C+urgency" alt="I design your product in Figma, then ship it on web and mobile. Atelier Sarang: Figma to web, iOS and Android, live. App Store and Google Play launches, handled end to end. Konnect: 2 codebases to 1, Android app 128 to 36 MB. Chili's: 1.29M+ users, $16M in the first month. Priced per project by scope, timeline and urgency." />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://sarangchaudhary.vercel.app/hire/"><img src="https://img.shields.io/badge/Work_with_me-FF6B35?style=for-the-badge" alt="Work with me" /></a>
-  <a href="https://sarangchaudhary.vercel.app/hire/#rates"><img src="https://img.shields.io/badge/Packages_%26_rates-0B0D12?style=for-the-badge" alt="Packages and rates" /></a>
+  <a href="https://sarangchaudhary.vercel.app/hire/#rates"><img src="https://img.shields.io/badge/Packages_%26_pricing-0B0D12?style=for-the-badge" alt="Packages and pricing" /></a>
   <a href="https://sarangchaudhary.vercel.app/cv/"><img src="https://img.shields.io/badge/Contract_CV-5CE1E6?style=for-the-badge&logo=readdotcv&logoColor=0B0D12" alt="Contract CV" /></a>
   <a href="https://sarangchaudhary.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-12151D?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sarang-chaudhary-401405178/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -19,14 +19,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Lead_Software_Engineer-Konnect_·_Seoul-FF6B35?style=flat-square" alt="Lead Software Engineer at Konnect, Seoul" />
-  <img src="https://img.shields.io/badge/Open_to-contract_work_·_15–20_h%2Fweek-5CE1E6?style=flat-square" alt="Open to contract work, 15–20 hours a week" />
+  <a href="https://sarangchaudhary.vercel.app/hire/"><img src="https://img.shields.io/badge/Atelier_Sarang-product_design_%26_app_launch_studio-5CE1E6?style=flat-square" alt="Atelier Sarang, product design and app launch studio" /></a>
   <img src="https://img.shields.io/badge/Experience-5%2B_years-F2F0EA?style=flat-square" alt="5+ years of experience" />
   <img src="https://img.shields.io/badge/Ships_to-App_Store_·_Google_Play_·_Web-FF6B35?style=flat-square" alt="Ships to the App Store, Google Play and the web" />
   <img src="https://komarev.com/ghpvc/?username=sarang999&label=Profile%20views&color=5CE1E6&style=flat-square" alt="Profile views" />
 </p>
 
 > [!TIP]
-> **The thirty-second version.** I take a product from a blank Figma file to the App Store, Google Play and the web, as one person: UX research, flows, a theme that is yours alone, the Next.js and React Native build, and the store release. Today I lead web and mobile at **Konnect**, an AI travel super-app in Seoul, where I design the product with the CEO and then ship it. Before that, at Gale Partners, I built web and mobile products for **Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chão, Pella and MilkPEP**. Every result below is measured before and after.
+> **The thirty-second version.** I take a product from a blank Figma file to the App Store, Google Play and the web, as one person: UX research, flows, a theme that is yours alone, the Next.js and React Native build, and the store release. Today I lead web and mobile at **Konnect**, an AI travel super-app in Seoul, where I design the product with the CEO and then ship it. Before that, at Gale Partners, I built web and mobile products for **Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chão, Pella and MilkPEP**. Client projects run through **Atelier Sarang**, my product design and app launch studio, priced per project. Every result below is measured before and after.
 
 <p align="center">
   <b>This pitch in your language:</b>
@@ -51,7 +51,7 @@
     <td align="center"><h2>−94%</h2>API latency<br/><sub>800 → 50 ms · 3-layer cache</sub></td>
   </tr>
   <tr>
-    <td align="center"><h2>86</h2>merge requests<br/><sub>13 working days · Konnect</sub></td>
+    <td align="center"><h2>86</h2>merge requests<br/><sub>one launch · Konnect</sub></td>
     <td align="center"><h2>5</h2>production releases<br/><sub>Android 1.0.14 → 1.0.16</sub></td>
     <td align="center"><h2>1,025</h2>files redesigned<br/><sub>web + Android + iOS, one change</sub></td>
     <td align="center"><h2>−82–90%</h2>image weight<br/><sub>hero 396 → 71 KB</sub></td>
@@ -78,7 +78,7 @@ flowchart LR
 
 ## Store launch, handled · engineering you can audit
 
-Every line below is something I did at Konnect in the last two weeks, not a promise.
+Every line below comes from a product that is live today, not a promise.
 
 <table>
   <tr>
@@ -119,23 +119,27 @@ Every line below is something I did at Konnect in the last two weeks, not a prom
   </tr>
 </table>
 
-## Work with me
+## Atelier Sarang · work with me
 
-| | What you get | Time | From |
-|---|---|---|---|
-| 🎨 **Design blueprint** | Your whole app and website in Figma, every screen annotated with what it does, a theme unique to your product, a design system and a clickable prototype | 4–6 weeks | **$9,500** · £7,400 · €8,700 |
-| 🚀 **Design to launch** | Everything in the blueprint, built in Next.js and Expo / React Native, sign-in, analytics and CI/CD set up, live on the App Store, Google Play and your domain, 30 days of fixes | 12–16 weeks | **$32,000** · £25,000 · €29,500 |
-| 🔍 **Discovery audit** | App size, memory, Core Web Vitals and release pipeline measured on real devices, with a written plan your team can run | 2 weeks | **$6,000** · £4,700 · €5,500 |
-| 🛠️ **Build engagement** | A fixed weekly block where I own one stream end to end: consolidation, performance or a new product surface | 3–6 months | **$720 / day** · £560 · €660 |
-| 🤝 **Retainer** | Reviews, release support, regressions and the next Expo or Next.js upgrade | monthly | **$3,200** · £2,500 · €2,950 |
+**Atelier Sarang** is my product design and app launch studio: one accountable owner from the first Figma screen to the store listing.
 
-<sub>"From" prices, invoiced in your currency. Your IP, your repos, your accounts; store developer accounts are opened in your name. Rates in AUD, CHF, AED, KRW and JPY are on the <a href="https://sarangchaudhary.vercel.app/hire/#rates">pitch page</a>.</sub>
+| | What you get | Time |
+|---|---|---|
+| 🚀 **Launch package** | UX research and UI in Figma, a **responsive web app** checked from 320 px phones to 1920 px desktops (tablets included), **iPhone + iPad** and **Android phone + tablet** apps from one codebase, and **App Store Connect + Google Play Console** set up in your name through review to go-live. 30 days of fixes, then a documented handover | design → live |
+| 🎨 **Design blueprint** | Your whole app and website in Figma, every screen annotated with what it does, a theme unique to your product, a design system and a clickable prototype | 4–6 weeks |
+| 🔍 **Discovery audit** | App size, memory, Core Web Vitals and release pipeline measured on real devices, with a written plan your team can run | 2 weeks |
+| 🛠️ **Build engagement** | I own one stream end to end on an agreed schedule: consolidation, performance or a new product surface | milestone-based |
+| 🤝 **Care plan** | Store updates, OS and SDK upgrades, regressions and small features once you're live | monthly |
+
+**Pricing is per project.** Scope, timeline and urgency set the quote, and it's open to discussion. Tell me your budget and I'll shape the scope or a phased plan to fit it. After a 30-minute call you get a fixed, itemised quote within two working days, paid in milestones.
+
+<sub>Your IP, your repos, your accounts; store developer accounts are opened in your name. NDA on request.</sub>
 
 <p align="center">
   <a href="https://sarangchaudhary.vercel.app/hire/"><b>Book a 30-minute call →</b></a>
 </p>
 
-## Now building
+## Selected work
 
 <details open>
 <summary><b>🧭 Konnect · AI travel super-app for foreigners in Korea</b> — Lead Frontend Engineer, web + mobile · <a href="https://konnect.kr">konnect.kr</a> · <a href="https://play.google.com/store/apps/details?id=com.konnect.kr">Android</a></summary>
@@ -153,7 +157,7 @@ AI search with streamed answers, events, taxi cashback, onboarding and profiles,
 - Moved the web app from CRA to **Next.js 16.4** on React 19 and converted **192 / 192 files** to strict TypeScript with zero `any`, compiling every file both ways to prove runtime behaviour unchanged.
 - Fixed 10+ live production bugs, added native Sign in with Apple, and documented every decision in **11 ADRs** with revert steps.
 
-**The last two weeks (16 Nov – 1 Dec 2026): 86 merge requests, 5 production releases**
+**Redesign, iOS launch and push notifications: 86 merge requests, 5 production releases**
 - Rolled out the **new Konnect UI** on web (mobile, tablet, desktop), Android and iOS in one **1,025-file** change on the live API, then a **redesigned AI search** (419 files) with streamed answers, step-by-step progress, translation, text selection and inline source chips.
 - Built **push notifications end to end**: inbox with an unseen badge, in-app banner, 4 Android channels, iOS push via **FCM/APNs** with a Swift **Notification Service Extension** for image pushes, deep links and events in 26 languages, with a safe fallback while the backend rolled out.
 - Took iOS from **no Apple setup to TestFlight**: App IDs, App Store Connect, distribution signing, a separate dev app on its own Firebase project, APNs keys per environment, and **Google Analytics 4** with dev and prod kept apart.
@@ -324,7 +328,7 @@ flowchart LR
   </picture>
 </p>
 
-<p align="center"><sub>GitHub only. Most of my day-to-day work ships through private GitLab repos (86 merge requests at Konnect in the last two weeks), so the real cadence is higher than this graph shows.</sub></p>
+<p align="center"><sub>GitHub only. Most of my day-to-day work ships through private GitLab repos (86 merge requests on one recent launch), so the real cadence is higher than this graph shows.</sub></p>
 
 ## What people I shipped with say
 
@@ -341,7 +345,7 @@ flowchart LR
 
 ## How I work with clients
 
-- **A fixed weekly block, 15–20 hours**, booked in advance. I own one stream completely rather than attending everything.
+- **Through Atelier Sarang**, a small independent studio. A limited number of projects at a time, so each gets a senior owner and an agreed schedule.
 - **A demo and a written update every week.** Every decision gets an ADR with revert steps.
 - **Measured before and after**, on real devices. If a number doesn't move, you hear it from me first.
 - **Your IP, your repos, your accounts.** Handover docs, so your team keeps the result.
@@ -370,7 +374,7 @@ flowchart LR
 </div>
 
 <!--
-Keywords: Lead Software Engineer, Design Engineer, Freelance React Native Developer, Contract Next.js Developer,
+Keywords: Atelier Sarang, product design and app launch studio, Lead Software Engineer, Design Engineer, Freelance React Native Developer, Contract Next.js Developer,
 Figma UI/UX Designer who codes, Product Designer and Engineer, MVP development, App Store and Google Play launch, TestFlight, push notifications, FCM, APNs, GitLab CI/CD,
 React, Next.js 16, React Native, Expo, TypeScript, Monorepo, Turborepo, App size optimisation, Web performance,
 Design systems, Konnect, Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chao, Pella, MilkPEP, Seoul, remote contract, US, UK, Europe, Germany, Netherlands, Switzerland, UAE, Korea, Japan
