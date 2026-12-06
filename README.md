@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=5CE1E6&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Archen%3A+architecture%2C+design%2C+web+%2B+apps+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Priced+per+project%3A+scope%2C+timeline%2C+urgency" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=C2410C&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Archen%3A+architecture%2C+design%2C+web+%2B+apps+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;Priced+per+project%3A+scope%2C+timeline%2C+urgency" alt="I design your product in Figma, then ship it on web and mobile. Archen: architecture, design, web and apps, live. App Store and Google Play launches, handled end to end. Konnect: 2 codebases to 1, Android app 128 to 36 MB. Chili's: 1.29M+ users, $16M in the first month. Priced per project by scope, timeline and urgency." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=5CE1E6&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Archen%3A+architecture%2C+design%2C+web+%2B+apps+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;From+%24880+%C2%B7+%E2%82%AC800+%C2%B7+%C2%A3670+%C2%B7+AED+3%2C230+a+day" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1300&color=C2410C&center=true&vCenter=true&width=920&lines=I+design+your+product+in+Figma%2C+then+ship+it+on+web+%2B+mobile;Archen%3A+architecture%2C+design%2C+web+%2B+apps+%E2%86%92+live;App+Store+%2B+Google+Play+launches%2C+handled+end+to+end;Konnect%3A+2+codebases+%E2%86%92+1%2C+Android+app+128+%E2%86%92+36+MB;Chili's%3A+1.29M%2B+users%2C+%2416M+in+the+first+month;From+%24880+%C2%B7+%E2%82%AC800+%C2%B7+%C2%A3670+%C2%B7+AED+3%2C230+a+day" alt="I design your product in Figma, then ship it on web and mobile. Archen: architecture, design, web and apps, live. App Store and Google Play launches, handled end to end. Konnect: 2 codebases to 1, Android app 128 to 36 MB. Chili's: 1.29M+ users, $16M in the first month. From $880, €800, £670 or AED 3,230 a day." />
   </picture>
 </p>
 
@@ -123,15 +123,17 @@ Every line below comes from a product that is live today, not a promise.
 
 **Archen** is my architecture, design and engineering studio for web and mobile: one accountable owner from the project structure and the first Figma screen to the store listing.
 
-| | What you get | Time |
-|---|---|---|
-| 🚀 **Launch package** | UX research and UI in Figma, a **responsive web app** checked from 320 px phones to 1920 px desktops (tablets included), **iPhone + iPad** and **Android phone + tablet** apps from one codebase, and **App Store Connect + Google Play Console** set up in your name through review to go-live. 30 days of fixes, then a documented handover | design → live |
-| 🎨 **Design blueprint** | Your whole app and website in Figma, every screen annotated with what it does, a theme unique to your product, a design system and a clickable prototype | 4–6 weeks |
-| 🔍 **Discovery audit** | App size, memory, Core Web Vitals and release pipeline measured on real devices, with a written plan your team can run | 2 weeks |
-| 🛠️ **Build engagement** | I own one stream end to end on an agreed schedule: consolidation, performance or a new product surface | milestone-based |
-| 🤝 **Care plan** | Store updates, OS and SDK upgrades, regressions and small features once you're live | monthly |
+| | What you get | Time | From |
+|---|---|---|---|
+| 🚀 **Launch package** | UX research and UI in Figma, a **responsive web app** checked from 320 px phones to 1920 px desktops (tablets included), **iPhone + iPad** and **Android phone + tablet** apps from one codebase, and **App Store Connect + Google Play Console** set up in your name through review to go-live. 30 days of fixes, then a documented handover | design → live | **$42,000**<br/><sub>€38,200 · £31,900 · AED 154,200</sub> |
+| 🎨 **Design blueprint** | Your whole app and website in Figma, every screen annotated with what it does, a theme unique to your product, a design system and a clickable prototype | 4–6 weeks | **$12,000**<br/><sub>€10,900 · £9,100 · AED 44,100</sub> |
+| 🔍 **Discovery audit** | App size, memory, Core Web Vitals and release pipeline measured on real devices, with a written plan your team can run | 2 weeks | **$7,500**<br/><sub>€6,800 · £5,700 · AED 27,500</sub> |
+| 🛠️ **Build engagement** | I own one stream end to end on an agreed schedule: consolidation, performance or a new product surface | milestone-based | **$880 / day**<br/><sub>€800 · £670 · AED 3,230</sub> |
+| 🤝 **Care plan** | Store updates, OS and SDK upgrades, regressions and small features once you're live | monthly | **$3,800 / month**<br/><sub>€3,500 · £2,900 · AED 14,000</sub> |
 
-**Pricing is per project.** Scope, timeline and urgency set the quote, and it's open to discussion. Tell me your budget and I'll shape the scope or a phased plan to fit it. After a 30-minute call you get a fixed, itemised quote within two working days, paid in milestones.
+**Starting prices; the fixed quote follows the call.** Scope, timeline and urgency move it, and it's open to discussion. Tell me your budget and I'll shape the scope or a phased plan to fit it. After a 30-minute call you get a fixed, itemised quote within two working days, paid in milestones and invoiced in your currency (USD, EUR, GBP or AED; other currencies are converted at the day's rate).
+
+**Why this rate:** 5+ years, products shipped for Chili's, Starbucks and Hard Rock at Gale Partners (1.29M+ monthly users, $16M in a migration's first month), and one person who designs in Figma and ships the code. Below a US agency's $100–180 an hour, above the UK contractor median, with a named lead who has already done the exact job.
 
 <sub>Your IP, your repos, your accounts; store developer accounts are opened in your name. NDA on request.</sub>
 
@@ -153,6 +155,19 @@ For teams that already have a product and want senior help on how it is built. Q
 </p>
 
 ## Selected work
+
+Shipped and still live. Every link opens the product or its store listing.
+
+| Product | What I built | Result | Live |
+|---|---|---|---|
+| 🧭 **Konnect** | AI travel super-app, web + Android + iOS from one monorepo | Android app **−72%**, **26** languages | <a href="https://konnect.kr">Web</a> · <a href="https://play.google.com/store/apps/details?id=com.konnect.kr">Google Play</a> |
+| 🌶️ **Chili's** | Ordering on web, iOS and Android | **1.29M+** monthly users, **$16M** first month | <a href="https://www.chilis.com/">Web</a> · <a href="https://apps.apple.com/us/app/chilis/id464383246">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.brinker.chilis">Google Play</a> |
+| 🏦 **Creative Planning** | Enterprise CMS, Next.js 16 monorepo | API **800 → 50 ms**, CDN **−80%** | <a href="https://creativeplanning.com/">Web</a> |
+| ☕ **Starbucks** | Campaign platform in en-US, en-CA, fr-CA | **3** locales, **25+** accessible components | <a href="https://protein.starbucks.com/">US</a> · <a href="https://protein.starbucks.ca/">CA</a> · <a href="https://proteines.starbucks.ca/">CA-FR</a> |
+| 🎸 **Hard Rock Unity** | Contactless hospitality app | **200+** venues in **75** countries | <a href="https://apps.apple.com/us/app/unity-by-hard-rock/id1609454172">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.shre.unitymobile.prod">Google Play</a> |
+| 🎬 **ContentForge** | My local-first bilingual AI video engine | **4** pieces a day at **₹0**, **41** MCP tools | <a href="https://sarangchaudhary.vercel.app/#projects">Portfolio</a> |
+
+<sub>Konnect is my current role (Lead Frontend Engineer). Chili's, Creative Planning, Starbucks and Hard Rock were built at Gale Partners, 2022–2026. ContentForge is my own product.</sub>
 
 <details open>
 <summary><b>🧭 Konnect · AI travel super-app for foreigners in Korea</b> — Lead Frontend Engineer, web + mobile · <a href="https://konnect.kr">konnect.kr</a> · <a href="https://play.google.com/store/apps/details?id=com.konnect.kr">Android</a></summary>
@@ -362,6 +377,7 @@ flowchart LR
 - **A demo and a written update every week.** Every decision gets an ADR with revert steps.
 - **Measured before and after**, on real devices. If a number doesn't move, you hear it from me first.
 - **Your IP, your repos, your accounts.** Handover docs, so your team keeps the result.
+- **Invoiced in your currency:** USD, EUR, GBP or AED, paid in milestones, never all up front.
 - **Time zones:** I keep 3–4 hours of daily overlap with UK and EU mornings or US-East early afternoon; Gulf, Korean and Japanese business hours overlap directly.
 
 ## Let's talk
@@ -390,5 +406,5 @@ flowchart LR
 Keywords: Archen, web and mobile architecture, project structure, design decisions, AI search and chat UI, streaming AI answers, product design and app launch studio, Lead Software Engineer, Design Engineer, Freelance React Native Developer, Contract Next.js Developer,
 Figma UI/UX Designer who codes, Product Designer and Engineer, MVP development, App Store and Google Play launch, TestFlight, push notifications, FCM, APNs, GitLab CI/CD,
 React, Next.js 16, React Native, Expo, TypeScript, Monorepo, Turborepo, App size optimisation, Web performance,
-Design systems, Konnect, Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chao, Pella, MilkPEP, Seoul, remote contract, US, UK, Europe, Germany, Netherlands, Switzerland, UAE, Korea, Japan
+Design systems, Konnect, Chili's, Starbucks, Hard Rock, Creative Planning, Fogo de Chao, Pella, MilkPEP, Seoul, remote contract, US, UK, Europe, Germany, Netherlands, Switzerland, UAE, Korea, Japan, rates in USD EUR GBP AED
 -->
