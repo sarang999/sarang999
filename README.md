@@ -78,7 +78,7 @@ flowchart LR
 
 ## Store launch, handled · engineering you can audit
 
-Every line below comes from a product that is live today, not a promise.
+The checklist I run for every release. Store rules change, so I check them again before each submission.
 
 <table>
   <tr>
@@ -89,12 +89,12 @@ Every line below comes from a product that is live today, not a promise.
   <tr valign="top">
     <td>
 
-- Apple Developer, App Store Connect, bundle IDs, signing and provisioning, **in your accounts**
-- TestFlight, and Play internal and closed testing (including the **12-tester, 14-day** test new Play accounts need)
-- Store listing, privacy labels, **Data safety** form, privacy manifest, age rating
+- Apple Developer, App Store Connect and Google Play Console **in your name** (a company account needs a D-U-N-S number), with bundle IDs, signing and provisioning
+- TestFlight, and Play internal and closed testing (including the **12-tester, 14-day** test Google requires of new personal accounts)
+- Store listing, privacy policy and labels, **Data safety** form, privacy manifest, age rating, export compliance, EU trader status
 - **Push** (APNs + FCM), deep links, analytics, crash reporting
-- Android **16 KB page-size** compliant, upload-key signing, no personal data in logs
-- Review rejections handled: demo login, in-app account deletion, privacy policy
+- Built to the store rules in force (December 2026: **iOS 26 SDK, Android API 36, 16 KB pages**), upload-key signing, no personal data in logs
+- Review rejections handled: demo login, account deletion in the app and by web link, guideline fixes and resubmission
 
 </td>
     <td>
@@ -110,7 +110,7 @@ Every line below comes from a product that is live today, not a promise.
     <td>
 
 - A reply within **one working day**; a written update and demo **every week**
-- **3–4 hours** of daily overlap with your time zone
+- **3–4 hours** of daily overlap with UK and EU mornings, 2–3 with US-East mornings
 - **Least-privilege access**: your Apple, Google and cloud accounts; no secrets in the repo; NDA on request
 - **Handover pack**: README, runbook, release guide, ADRs, recorded walkthrough
 - No lock-in: your IP, your repos, your accounts
@@ -133,7 +133,7 @@ Every line below comes from a product that is live today, not a promise.
 
 **Starting prices; the fixed quote follows the call.** Scope, timeline and urgency move it, and it's open to discussion. Tell me your budget and I'll shape the scope or a phased plan to fit it. After a 30-minute call you get a fixed, itemised quote within two working days, paid in milestones and invoiced in your currency (USD, EUR, GBP or AED; other currencies are converted at the day's rate).
 
-**Why this rate:** 5+ years, products shipped for Chili's, Starbucks and Hard Rock at Gale Partners (1.29M+ monthly users, $16M in a migration's first month), and one person who designs in Figma and ships the code. Below a US agency's $100–180 an hour, above the UK contractor median, with a named lead who has already done the exact job.
+**Why this rate:** 5+ years, products shipped for Chili's, Starbucks and Hard Rock at Gale Partners (1.29M+ monthly users, $16M in a migration's first month), and one person who designs in Figma and ships the code. At the lower end of a US agency's $100–180 an hour, above the UK contractor median, with a named lead who has already done the exact job.
 
 <sub>Your IP, your repos, your accounts; store developer accounts are opened in your name. NDA on request.</sub>
 
@@ -160,17 +160,17 @@ Shipped and still live. Every link opens the product or its store listing.
 
 | Product | What I built | Result | Live |
 |---|---|---|---|
-| 🧭 **Konnect** | AI travel super-app, web + Android + iOS from one monorepo | Android app **−72%**, **26** languages | <a href="https://konnect.kr">Web</a> · <a href="https://play.google.com/store/apps/details?id=com.konnect.kr">Google Play</a> |
+| 🧭 **Konnect** | AI travel super-app, web + Android + iOS from one monorepo | Android app **−72%**, **26** languages | <a href="https://konnect.kr">Web</a> · <a href="https://apps.apple.com/app/konnect-kr/id6839588797">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.konnect.kr">Google Play</a> |
 | 🌶️ **Chili's** | Ordering on web, iOS and Android | **1.29M+** monthly users, **$16M** first month | <a href="https://www.chilis.com/">Web</a> · <a href="https://apps.apple.com/us/app/chilis/id464383246">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.brinker.chilis">Google Play</a> |
 | 🏦 **Creative Planning** | Enterprise CMS, Next.js 16 monorepo | API **800 → 50 ms**, CDN **−80%** | <a href="https://creativeplanning.com/">Web</a> |
 | ☕ **Starbucks** | Campaign platform in en-US, en-CA, fr-CA | **3** locales, **25+** accessible components | <a href="https://protein.starbucks.com/">US</a> · <a href="https://protein.starbucks.ca/">CA</a> · <a href="https://proteines.starbucks.ca/">CA-FR</a> |
 | 🎸 **Hard Rock Unity** | Contactless hospitality app | **200+** venues in **75** countries | <a href="https://apps.apple.com/us/app/unity-by-hard-rock/id1609454172">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.shre.unitymobile.prod">Google Play</a> |
-| 🎬 **ContentForge** | My local-first bilingual AI video engine | **4** pieces a day at **₹0**, **41** MCP tools | <a href="https://sarangchaudhary.vercel.app/#projects">Portfolio</a> |
+| 🎬 **ContentForge** | My local-first bilingual AI video engine | **4** pieces a day at **$0**, **41** MCP tools | <a href="https://sarangchaudhary.vercel.app/#projects">Portfolio</a> |
 
 <sub>Konnect is my current role (Lead Frontend Engineer). Chili's, Creative Planning, Starbucks and Hard Rock were built at Gale Partners, 2022–2026. ContentForge is my own product.</sub>
 
 <details open>
-<summary><b>🧭 Konnect · AI travel super-app for foreigners in Korea</b> — Lead Frontend Engineer, web + mobile · <a href="https://konnect.kr">konnect.kr</a> · <a href="https://play.google.com/store/apps/details?id=com.konnect.kr">Android</a></summary>
+<summary><b>🧭 Konnect · AI travel super-app for foreigners in Korea</b> — Lead Frontend Engineer, web + mobile · <a href="https://konnect.kr">konnect.kr</a> · <a href="https://play.google.com/store/apps/details?id=com.konnect.kr">Android</a> · <a href="https://apps.apple.com/app/konnect-kr/id6839588797">iOS</a></summary>
 
 AI search with streamed answers, events, taxi cashback, onboarding and profiles, in **26 languages** on web, Android and iOS. I report to the CEO and CTO, set the frontend roadmap and join the CEO on advertiser pitches.
 
@@ -188,14 +188,14 @@ AI search with streamed answers, events, taxi cashback, onboarding and profiles,
 **Redesign, iOS launch and push notifications: 86 merge requests, 5 production releases**
 - Rolled out the **new Konnect UI** on web (mobile, tablet, desktop), Android and iOS in one **1,025-file** change on the live API, then a **redesigned AI search** (419 files) with streamed answers, step-by-step progress, translation, text selection and inline source chips.
 - Built **push notifications end to end**: inbox with an unseen badge, in-app banner, 4 Android channels, iOS push via **FCM/APNs** with a Swift **Notification Service Extension** for image pushes, deep links and events in 26 languages, with a safe fallback while the backend rolled out.
-- Took iOS from **no Apple setup to TestFlight**: App IDs, App Store Connect, distribution signing, a separate dev app on its own Firebase project, APNs keys per environment, and **Google Analytics 4** with dev and prod kept apart.
+- Took iOS from **no Apple setup to live on the App Store**: App IDs, App Store Connect, distribution signing, a separate dev app on its own Firebase project, APNs keys per environment, and **Google Analytics 4** with dev and prod kept apart.
 - Cut image weight **82–90%**; route data arrives **650 ms** sooner and About on desktop paints **1.7 s** sooner. Made location, weather and directions work for visitors **outside Korea**. Readied Android for Google Play: upload-key signing, **16 KB pages**, no personal data in release logs.
 
 <sub>Next.js 16.4 · React 19 · React Native 0.81 · Expo SDK 54 · TypeScript · Redux Toolkit · Reanimated 4 · Firebase Auth · pnpm · Turborepo · GitLab CI · AWS · Playwright · Figma · FCM · APNs · App Store Connect · Google Play Console · GA4</sub>
 </details>
 
 <details>
-<summary><b>🎬 ContentForge · local-first bilingual AI video engine</b> — my own product · 4 pieces a day, ₹0 per video</summary>
+<summary><b>🎬 ContentForge · local-first bilingual AI video engine</b> — my own product · 4 pieces a day, $0 per video</summary>
 
 - Daily market-analysis videos, reels and cartoon shorts in Hindi and English, narrated in a cloned voice and rendered on my own machine.
 - A 15+ package Turborepo: data engine (NSE, BSE, RSS, Google Trends) → topic scoring → local LLM scripts (Ollama · Gemma 4) → emotion-aware TTS (Chatterbox) → FFmpeg mix → Remotion render → mlx-whisper captions, behind a Hono API and React dashboard.
@@ -378,7 +378,7 @@ flowchart LR
 - **Measured before and after**, on real devices. If a number doesn't move, you hear it from me first.
 - **Your IP, your repos, your accounts.** Handover docs, so your team keeps the result.
 - **Invoiced in your currency:** USD, EUR, GBP or AED, paid in milestones, never all up front.
-- **Time zones:** I keep 3–4 hours of daily overlap with UK and EU mornings or US-East early afternoon; Gulf, Korean and Japanese business hours overlap directly.
+- **Time zones:** I keep 3–4 hours of daily overlap with UK and EU mornings, or 2–3 hours with US-East mornings; Gulf, Korean and Japanese business hours overlap directly.
 
 ## Let's talk
 
