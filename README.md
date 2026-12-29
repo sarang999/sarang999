@@ -20,7 +20,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Lead_Software_Engineer-Konnect_·_Seoul-FF6B35?style=flat-square" alt="Lead Software Engineer at Konnect, Seoul" />
   <a href="https://sarangchaudhary.vercel.app/hire/"><img src="https://img.shields.io/badge/Archen-web_%26_mobile_architecture%2C_design_%26_app_launch-5CE1E6?style=flat-square" alt="Archen, web and mobile architecture, design and app launch studio" /></a>
-  <img src="https://img.shields.io/badge/Experience-5%2B_years-F2F0EA?style=flat-square" alt="5+ years of experience" />
+  <img src="https://img.shields.io/badge/Experience-nearly_5_years-F2F0EA?style=flat-square" alt="Nearly 5 years of experience" />
   <img src="https://img.shields.io/badge/Ships_to-App_Store_·_Google_Play_·_Web-FF6B35?style=flat-square" alt="Ships to the App Store, Google Play and the web" />
   <img src="https://komarev.com/ghpvc/?username=sarang999&label=Profile%20views&color=5CE1E6&style=flat-square" alt="Profile views" />
 </p>
@@ -133,7 +133,7 @@ The checklist I run for every release. Store rules change, so I check them again
 
 **Starting prices; the fixed quote follows the call.** Scope, timeline and urgency move it, and it's open to discussion. Tell me your budget and I'll shape the scope or a phased plan to fit it. After a 30-minute call you get a fixed, itemised quote within two working days, paid in milestones and invoiced in your currency (USD, EUR, GBP or AED; other currencies are converted at the day's rate).
 
-**Why this rate:** 5+ years, products shipped for Chili's, Starbucks and Hard Rock at Gale Partners (1.29M+ monthly users, $16M in a migration's first month), and one person who designs in Figma and ships the code. At the lower end of a US agency's $100–180 an hour, above the UK contractor median, with a named lead who has already done the exact job.
+**Why this rate:** nearly 5 years, products shipped for Chili's, Starbucks and Hard Rock at Gale Partners (1.29M+ monthly users, $16M in a migration's first month), and one person who designs in Figma and ships the code. At the lower end of a US agency's $100–180 an hour, above the UK contractor median, with a named lead who has already done the exact job.
 
 <sub>Your IP, your repos, your accounts; store developer accounts are opened in your name. NDA on request.</sub>
 
