@@ -46,15 +46,16 @@
   </tr>
 </table>
 
-**Live products**
+**Products I built**
 
-| | What I built | Open it |
+| | What it is | Open it |
 |---|---|---|
 | **Konnect** | AI travel super-app for foreigners in Korea | [Web](https://konnect.kr) · [App Store](https://apps.apple.com/app/konnect-kr/id6839588797) · [Google Play](https://play.google.com/store/apps/details?id=com.konnect.kr) |
 | **Chili's** | Ordering on web, iOS and Android | [Web](https://www.chilis.com/) · [App Store](https://apps.apple.com/us/app/chilis/id464383246) · [Google Play](https://play.google.com/store/apps/details?id=com.brinker.chilis) |
 | **Hard Rock Unity** | Hospitality app: mobile keys, payments, loyalty | [App Store](https://apps.apple.com/us/app/unity-by-hard-rock/id1609454172) · [Google Play](https://play.google.com/store/apps/details?id=com.shre.unitymobile.prod) |
 | **Starbucks** | Campaign platform in 3 locales | [US](https://protein.starbucks.com/) · [CA](https://protein.starbucks.ca/) · [CA-FR](https://proteines.starbucks.ca/) |
 | **Creative Planning** | Enterprise CMS platform | [Web](https://creativeplanning.com/) |
+| **Pella business dashboard** | Role-based analytics: charts, heat maps, promotions | Client dashboard, no public link listed |
 
 <sub>Konnect is my current role (Lead Frontend Engineer, since November 2026). The other products were built at Gale Partners, April 2022 – October 2026.</sub>
 
