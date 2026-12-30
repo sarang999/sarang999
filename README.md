@@ -180,7 +180,7 @@ AI search with streamed answers, events, taxi cashback, onboarding and profiles,
 
 **Engineering**
 - Unified a Create React App website and an Expo / React Native app into **one pnpm + Turborepo monorepo** with 7 shared packages (theme, i18n in 26 languages, analytics, config, utils, ESLint, TypeScript), migrating about 60,000 lines with **135 visual and network parity checks** across 9 breakpoints and zero behaviour change.
-- Cut the Android app **128 MB → 36 MB (−72%)** and the iOS install **78.5 MB → 45 MB (−43%)** with R8, native dead-code removal, framework stripping and a pixel-verified lossless asset pipeline.
+- Cut the Android app **128 MB → 36 MB (−72%)** with R8, native dead-code removal and a pixel-verified lossless asset pipeline.
 - Reduced onboarding memory by **up to 245 MB** and removed **100% of redundant re-renders** while AI answers stream (60 → 0 per 20 updates).
 - Moved the web app from CRA to **Next.js 16.4** on React 19 and converted **192 / 192 files** to strict TypeScript with zero `any`, compiling every file both ways to prove runtime behaviour unchanged.
 - Fixed 10+ live production bugs, added native Sign in with Apple, and documented every decision in **11 ADRs** with revert steps.
