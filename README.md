@@ -98,6 +98,15 @@ Prices in EUR, GBP and AED are on the [pitch page](https://sarangchaudhary.verce
 **Prove** Playwright, Jest, Vitest, Storybook, Lighthouse, Perfetto<br/>
 **AI** 3.6+ years in daily production work: Claude, GitHub Copilot and, more recently, MCP servers
 
+## Shipping streak
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sarang999&hide_border=true&card_width=840&background=0B0D12&ring=FF6B35&fire=FF6B35&currStreakNum=F2F0EA&currStreakLabel=5CE1E6&sideNums=F2F0EA&sideLabels=5CE1E6&dates=8A8F9C&stroke=232838" />
+    <img src="https://streak-stats.demolab.com?user=sarang999&hide_border=true&card_width=840&background=FFFFFF&ring=FF6B35&fire=FF6B35&currStreakNum=0B0D12&currStreakLabel=C2410C&sideNums=0B0D12&sideLabels=0E7490&dates=57606F&stroke=E5E7EB" alt="GitHub streak: total contributions, current streak and longest streak" width="100%" />
+  </picture>
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarang999/sarang999/output/github-contribution-grid-snake-dark.svg" />
@@ -105,7 +114,7 @@ Prices in EUR, GBP and AED are on the [pitch page](https://sarangchaudhary.verce
   </picture>
 </p>
 
-<p align="center"><sub>Most of my work ships through private repositories, so this graph shows only part of it.</sub></p>
+<p align="center"><sub>Live from GitHub, public and private repositories. Work on GitLab is not counted here.</sub></p>
 
 <p align="center">
   <a href="https://sarangchaudhary.vercel.app/hire/"><img src="https://img.shields.io/badge/Book_a_30--min_call-FF6B35?style=for-the-badge" alt="Book a 30-minute call" /></a>
