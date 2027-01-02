@@ -59,7 +59,7 @@
 | **MilkPEP video customiser** | Real-time branded video tool, 90%+ test coverage | Client tool, no public link listed |
 | **ContentForge** | My own product: a local AI engine that makes 4 narrated videos a day in Hindi and English, at $0 per video | [Portfolio](https://sarangchaudhary.vercel.app/#projects) |
 
-<sub>Konnect is my current role (Lead Frontend Engineer, since November 2026). ContentForge is my personal project. The other products were built at Gale Partners, April 2022 – October 2026, where I also worked on Fogo de Chão.</sub>
+<sub>Konnect is my current role (Lead Software Engineer, since November 2026). ContentForge is my personal project. The other products were built at Gale Partners, April 2022 – October 2026, where I also worked on Fogo de Chão.</sub>
 
 ## Work with me
 
